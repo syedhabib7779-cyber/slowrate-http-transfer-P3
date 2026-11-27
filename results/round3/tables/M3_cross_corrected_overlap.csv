@@ -1,0 +1,4 @@
+pair,tool,n,rows_with_rounded_match
+2017 in 2018,benign,305981,12968
+2017 in 2018,slowhttptest,1730,0
+2017 in 2018,slowloris,3592,40

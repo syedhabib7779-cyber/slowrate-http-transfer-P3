@@ -1,0 +1,72 @@
+{
+  "C": {
+    "seeds10": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seeds5": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seeds3": [
+      1,
+      2,
+      3
+    ],
+    "fprs": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "n_blocks": 20,
+    "split_seed": 42,
+    "epochs": 30,
+    "boot": 1000,
+    "n_subset_draws": 15,
+    "subset_sizes": [
+      3,
+      6,
+      10
+    ],
+    "payload_min": 20,
+    "prevalences": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "domain_n": 20000,
+    "hist_bins": 4000
+  },
+  "paths": {
+    "2017": "/kaggle/input/datasets/dhoogla/distrinetcicids2017/DoS-Wednesday.parquet",
+    "2018": "/kaggle/input/datasets/dhoogla/distrinetcsecicids2018/Dos1-Thursday-15-02-2018.parquet",
+    "cicdos": "/kaggle/input/datasets/dhoogla/cicdos2017/cicdos2017.parquet",
+    "2017orig": "/kaggle/input/datasets/mdalamintalukder/cicids2017/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv"
+  },
+  "inputs_sha256": {
+    "2017": "5a224991ed4f1cc844827d2be5021ffa54b0b2f90576e5c28ca0c39f3ce581d2",
+    "2018": "c8c98080775af4f76d815b1d8b6be041e96dfeb2c8f14d00de1d2ab23c96305d",
+    "cicdos": "b1a960be2fbd9e22346cff7d8338854737fd4a7536445e98fdd33c0bd8aa6178",
+    "2017orig": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a"
+  },
+  "threshold_rule": "alert if score >= t; t = smallest score edge with benign share >= t not above budget; ties never split",
+  "scaler": "z-score fitted on the (capped) training sample",
+  "retime_exact": "log1p(R/k), R = Flow Bytes/s in bytes per second",
+  "ndgroup": "features rounded to 3 significant figures; group takes the roles of its first member in file order",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "sklearn": "1.6.1"
+  }
+}

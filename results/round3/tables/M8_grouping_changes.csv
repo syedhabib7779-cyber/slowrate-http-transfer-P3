@@ -1,0 +1,13 @@
+variant,role,rows_changed,n
+2017|benign|keep_first|block_then_dedup_ndgroup,role_src,15796,311303
+2017|benign|keep_first|block_then_dedup_ndgroup,role_tgt,12678,311303
+2017|benign|keep_first|block_then_dedup_ndgroup,fold,20332,311303
+2017|benign|keep_first|block_then_dedup_ndgroup,role_flow,20385,311303
+2018|benign|keep_first|block_then_dedup_ndgroup,role_src,584324,3939703
+2018|benign|keep_first|block_then_dedup_ndgroup,role_tgt,564911,3939703
+2018|benign|keep_first|block_then_dedup_ndgroup,fold,888507,3939703
+2018|benign|keep_first|block_then_dedup_ndgroup,role_flow,641998,3939703
+cicdos|benign|keep_first|block_then_dedup_ndgroup,role_src,25981,199011
+cicdos|benign|keep_first|block_then_dedup_ndgroup,role_tgt,27954,199011
+cicdos|benign|keep_first|block_then_dedup_ndgroup,fold,44652,199011
+cicdos|benign|keep_first|block_then_dedup_ndgroup,role_flow,39935,199011
