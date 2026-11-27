@@ -1,0 +1,449 @@
+{
+  "revision_config": {
+    "seeds_main": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seeds_abl": [
+      1,
+      2,
+      3
+    ],
+    "fprs": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "n_blocks": 20,
+    "src_split": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "tgt_cal_frac": 0.5,
+    "train_cap": {
+      "2017": null,
+      "2018": 20,
+      "cicdos": 20
+    },
+    "boot": 2000,
+    "prevalences": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "domain_n": 20000,
+    "epochs": 30,
+    "retime_k": [
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "split_seed": 42,
+    "save_score_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "plan": [
+    [
+      "2017",
+      "fgsan_retime_all",
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "benign"
+    ],
+    [
+      "2018",
+      "fgsan_retime_all",
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "fgsan_none_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_retime_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_timing",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_volume",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_scale",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_no_timing",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_no_volume",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "mlp_none_no_scale",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "rf_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "logreg_all",
+      [
+        1
+      ],
+      "benign"
+    ],
+    [
+      "2017",
+      "fgsan_retime_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "drop"
+    ],
+    [
+      "2018",
+      "fgsan_retime_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "drop"
+    ],
+    [
+      "cicdos",
+      "fgsan_retime_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ],
+    [
+      "cicdos",
+      "mlp_none_all",
+      [
+        1,
+        2,
+        3
+      ],
+      "benign"
+    ]
+  ],
+  "arms": {
+    "fgsan_retime_all": {
+      "model": "fgsan",
+      "feats": "all",
+      "aug": true
+    },
+    "fgsan_none_all": {
+      "model": "fgsan",
+      "feats": "all",
+      "aug": false
+    },
+    "mlp_retime_all": {
+      "model": "mlp",
+      "feats": "all",
+      "aug": true
+    },
+    "mlp_none_all": {
+      "model": "mlp",
+      "feats": "all",
+      "aug": false
+    },
+    "mlp_none_timing": {
+      "model": "mlp",
+      "feats": "timing",
+      "aug": false
+    },
+    "mlp_none_volume": {
+      "model": "mlp",
+      "feats": "volume",
+      "aug": false
+    },
+    "mlp_none_scale": {
+      "model": "mlp",
+      "feats": "scale",
+      "aug": false
+    },
+    "mlp_none_no_timing": {
+      "model": "mlp",
+      "feats": "no_timing",
+      "aug": false
+    },
+    "mlp_none_no_volume": {
+      "model": "mlp",
+      "feats": "no_volume",
+      "aug": false
+    },
+    "mlp_none_no_scale": {
+      "model": "mlp",
+      "feats": "no_scale",
+      "aug": false
+    },
+    "logreg_all": {
+      "model": "logreg",
+      "feats": "all",
+      "aug": false
+    },
+    "rf_all": {
+      "model": "rf",
+      "feats": "all",
+      "aug": false
+    }
+  },
+  "feature_subsets": {
+    "all": [
+      "flow_iat_cv",
+      "fwd_iat_cv",
+      "bwd_iat_cv",
+      "iat_min_over_mean",
+      "iat_max_over_mean",
+      "fwd_iat_share",
+      "bwd_iat_share",
+      "idle_share",
+      "active_share",
+      "idle_over_iat",
+      "fwd_len_over_mtu",
+      "bwd_over_fwd_bytes",
+      "bwd_over_fwd_pkts",
+      "fwd_len_cv",
+      "fwd_len_range_over_mean",
+      "payload_fill",
+      "log_fwd_pkts",
+      "log_bwd_pkts",
+      "log_byts_per_s"
+    ],
+    "timing": [
+      "flow_iat_cv",
+      "fwd_iat_cv",
+      "bwd_iat_cv",
+      "iat_min_over_mean",
+      "iat_max_over_mean",
+      "fwd_iat_share",
+      "bwd_iat_share",
+      "idle_share",
+      "active_share",
+      "idle_over_iat"
+    ],
+    "volume": [
+      "fwd_len_over_mtu",
+      "bwd_over_fwd_bytes",
+      "bwd_over_fwd_pkts",
+      "fwd_len_cv",
+      "fwd_len_range_over_mean",
+      "payload_fill"
+    ],
+    "scale": [
+      "log_fwd_pkts",
+      "log_bwd_pkts",
+      "log_byts_per_s"
+    ],
+    "no_timing": [
+      "fwd_len_over_mtu",
+      "bwd_over_fwd_bytes",
+      "bwd_over_fwd_pkts",
+      "fwd_len_cv",
+      "fwd_len_range_over_mean",
+      "payload_fill",
+      "log_fwd_pkts",
+      "log_bwd_pkts",
+      "log_byts_per_s"
+    ],
+    "no_volume": [
+      "flow_iat_cv",
+      "fwd_iat_cv",
+      "bwd_iat_cv",
+      "iat_min_over_mean",
+      "iat_max_over_mean",
+      "fwd_iat_share",
+      "bwd_iat_share",
+      "idle_share",
+      "active_share",
+      "idle_over_iat",
+      "log_fwd_pkts",
+      "log_bwd_pkts",
+      "log_byts_per_s"
+    ],
+    "no_scale": [
+      "flow_iat_cv",
+      "fwd_iat_cv",
+      "bwd_iat_cv",
+      "iat_min_over_mean",
+      "iat_max_over_mean",
+      "fwd_iat_share",
+      "bwd_iat_share",
+      "idle_share",
+      "active_share",
+      "idle_over_iat",
+      "fwd_len_over_mtu",
+      "bwd_over_fwd_bytes",
+      "bwd_over_fwd_pkts",
+      "fwd_len_cv",
+      "fwd_len_range_over_mean",
+      "payload_fill"
+    ]
+  },
+  "train_config": {
+    "aug_prob": 0.5,
+    "batch_size": 256,
+    "dropout": 0.3,
+    "emb_dim": 32,
+    "epochs": 30,
+    "focal_alpha": 0.25,
+    "focal_gamma": 2.0,
+    "lr": 0.001,
+    "min_epochs": 5,
+    "n_heads": 4,
+    "patience": null,
+    "select_metric": "auc_pr",
+    "weight_decay": 1e-05
+  },
+  "retime_aug": {
+    "sensitive_features": [
+      "log_byts_per_s"
+    ],
+    "log_uniform_k": [
+      0.3,
+      3.0
+    ],
+    "applied_to_fraction_of_batch": 0.5
+  },
+  "n_params": {
+    "fgsan": 11330,
+    "mlp": 2594
+  },
+  "scaler": "z-score fitted on source TRAIN blocks only; clip \u00b120",
+  "threshold_rule": "calibrate_threshold_at_fpr on benign scores only; source_cal from source VAL benign; target_native from target CAL benign blocks (disjoint from target TEST blocks)",
+  "inputs": {
+    "2017": {
+      "path": "/kaggle/input/datasets/dhoogla/distrinetcicids2017/DoS-Wednesday.parquet",
+      "bytes": 66665039,
+      "sha256": "5a224991ed4f1cc844827d2be5021ffa54b0b2f90576e5c28ca0c39f3ce581d2"
+    },
+    "2018": {
+      "path": "/kaggle/input/datasets/dhoogla/distrinetcsecicids2018/Dos1-Thursday-15-02-2018.parquet",
+      "bytes": 560634108,
+      "sha256": "c8c98080775af4f76d815b1d8b6be041e96dfeb2c8f14d00de1d2ab23c96305d"
+    },
+    "cicdos": {
+      "path": "/kaggle/input/datasets/dhoogla/cicdos2017/cicdos2017.parquet",
+      "bytes": 27771330,
+      "sha256": "b1a960be2fbd9e22346cff7d8338854737fd4a7536445e98fdd33c0bd8aa6178"
+    }
+  },
+  "row_order_for_blocks": {
+    "2017|benign": "file_row_order",
+    "2018|benign": "file_row_order",
+    "cicdos|benign": "file_row_order",
+    "2017|drop": "file_row_order",
+    "2018|drop": "file_row_order"
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "gpu": "Tesla T4"
+  }
+}

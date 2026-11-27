@@ -1,0 +1,9 @@
+population,features,n_each,auc_corrected_vs_original
+benign,all19,20000,0.7953911437500001
+benign,timing,20000,0.8024345875
+benign,volume,20000,0.7060874125000001
+benign,scale,20000,0.65719951875
+slowloris,all19,3592,0.9985581350345731
+slowloris,timing,3592,0.9992969064226846
+slowloris,volume,3592,0.9542925491347425
+slowloris,scale,3592,0.9062113934408706

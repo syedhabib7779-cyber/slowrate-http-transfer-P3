@@ -1,0 +1,41 @@
+{
+  "2017|benign": {
+    "n_conflicting_vectors": 0,
+    "n_rows_in_conflicting_vectors": 0,
+    "rows_by_tool": {},
+    "policy": "keep first occurrence (same as original pipeline)"
+  },
+  "2018|benign": {
+    "n_conflicting_vectors": 0,
+    "n_rows_in_conflicting_vectors": 0,
+    "rows_by_tool": {},
+    "policy": "keep first occurrence (same as original pipeline)"
+  },
+  "cicdos|benign": {
+    "n_conflicting_vectors": 155,
+    "n_rows_in_conflicting_vectors": 1402,
+    "rows_by_tool": {
+      "benign": 1215,
+      "slowheaders": 58,
+      "rudy": 50,
+      "slowbody2": 35,
+      "goldeneye": 29,
+      "slowloris": 8,
+      "hulk": 5,
+      "slowread": 2
+    },
+    "policy": "keep first occurrence (same as original pipeline)"
+  },
+  "2017|drop": {
+    "n_conflicting_vectors": 0,
+    "n_rows_in_conflicting_vectors": 0,
+    "rows_by_tool": {},
+    "policy": "keep first occurrence (same as original pipeline)"
+  },
+  "2018|drop": {
+    "n_conflicting_vectors": 0,
+    "n_rows_in_conflicting_vectors": 0,
+    "rows_by_tool": {},
+    "policy": "keep first occurrence (same as original pipeline)"
+  }
+}

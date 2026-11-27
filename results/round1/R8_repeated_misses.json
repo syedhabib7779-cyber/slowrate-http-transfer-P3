@@ -1,0 +1,73 @@
+{
+  "per_seed_missed": [
+    224,
+    237,
+    232,
+    235,
+    237
+  ],
+  "always_missed": 222,
+  "ever_missed": 242,
+  "n_attack": 7438,
+  "always_missed_blocks": 12,
+  "raw_median_always_missed": {
+    "duration": 81845673.0,
+    "fwd_pkts": 5.0,
+    "bwd_pkts": 4.0,
+    "fwd_bytes": 8.0,
+    "flow_iat_mean": 10230710.0,
+    "idle_mean": 81786888.0,
+    "active_mean": 2.0
+  },
+  "raw_median_caught": {
+    "duration": 107133998.0,
+    "fwd_pkts": 14.0,
+    "bwd_pkts": 3.0,
+    "fwd_bytes": 2530.0,
+    "flow_iat_mean": 6416941.0,
+    "idle_mean": 24012564.0,
+    "active_mean": 5534119.0
+  },
+  "dimless_median_always_missed": {
+    "flow_iat_cv": 2.8260936737060547,
+    "fwd_iat_cv": 1.9980754852294922,
+    "bwd_iat_cv": 1.731720209121704,
+    "iat_min_over_mean": 1.954901591716407e-07,
+    "iat_max_over_mean": 7.99422550201416,
+    "fwd_iat_share": 1.0,
+    "bwd_iat_share": 0.9995018839836121,
+    "idle_share": 0.9992780685424805,
+    "active_share": 1.932112425606647e-08,
+    "idle_over_iat": 7.994224548339844,
+    "fwd_len_over_mtu": 0.0010666666785255075,
+    "bwd_over_fwd_bytes": 64.5,
+    "bwd_over_fwd_pkts": 0.800000011920929,
+    "fwd_len_cv": 2.2360680103302,
+    "fwd_len_range_over_mean": 5.0,
+    "payload_fill": 0.03881481662392616,
+    "log_fwd_pkts": 1.7917594909667969,
+    "log_bwd_pkts": 1.6094379425048828,
+    "log_byts_per_s": 2.0017898082733154
+  },
+  "dimless_median_caught": {
+    "flow_iat_cv": 2.1175270080566406,
+    "fwd_iat_cv": 1.8376028537750244,
+    "bwd_iat_cv": 0.5894497632980347,
+    "iat_min_over_mean": 3.1390507615469687e-07,
+    "iat_max_over_mean": 7.999772071838379,
+    "fwd_iat_share": 1.0,
+    "bwd_iat_share": 0.9914284348487854,
+    "idle_share": 0.22402837872505188,
+    "active_share": 0.05200580134987831,
+    "idle_over_iat": 3.758779764175415,
+    "fwd_len_over_mtu": 0.1124444454908371,
+    "bwd_over_fwd_bytes": 0.0,
+    "bwd_over_fwd_pkts": 0.2142857164144516,
+    "fwd_len_cv": 0.6241877675056458,
+    "fwd_len_range_over_mean": 1.3636363744735718,
+    "payload_fill": 0.09370370209217072,
+    "log_fwd_pkts": 2.70805025100708,
+    "log_bwd_pkts": 1.3862943649291992,
+    "log_byts_per_s": 3.194242477416992
+  }
+}
