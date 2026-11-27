@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+scores/
+ckpt/
+manifests/
+*.npz
+*.pt
+cache_*.parquet
+data/
+.DS_Store
