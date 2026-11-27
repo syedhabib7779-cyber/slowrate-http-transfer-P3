@@ -1,6 +1,6 @@
 # Low False-Positive Transfer of Flow-Feature Slow-Rate HTTP Detectors across CIC Benchmarks
 
-Code, notebooks and results for the paper:
+Code, notebooks and results for the paper (repository: https://github.com/syedhabib7779-cyber/slowrate-http-transfer-P3):
 
 > Syed Habib Ullah Shah, Sheeraz Akram, M. Arfan Jaffar. *Low False-Positive Transfer of Flow-Feature Slow-Rate HTTP Detectors across CIC Benchmarks: A Block-Level Evaluation.* Manuscript under preparation, 2026.
 
