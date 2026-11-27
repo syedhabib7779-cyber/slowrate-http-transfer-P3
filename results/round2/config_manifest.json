@@ -1,0 +1,84 @@
+{
+  "C": {
+    "seeds10": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seeds5": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seeds3": [
+      1,
+      2,
+      3
+    ],
+    "fprs": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "n_blocks": 20,
+    "split_seed": 42,
+    "epochs": 30,
+    "boot": 1000,
+    "n_subset_draws": 15,
+    "subset_sizes": [
+      3,
+      6,
+      10
+    ],
+    "payload_min": 20,
+    "prevalences": [
+      0.001,
+      0.01,
+      0.05
+    ],
+    "domain_n": 20000,
+    "hist_bins": 4000
+  },
+  "paths": {
+    "2017": "/kaggle/input/datasets/dhoogla/distrinetcicids2017/DoS-Wednesday.parquet",
+    "2018": "/kaggle/input/datasets/dhoogla/distrinetcsecicids2018/Dos1-Thursday-15-02-2018.parquet",
+    "cicdos": "/kaggle/input/datasets/dhoogla/cicdos2017/cicdos2017.parquet",
+    "2017orig": null
+  },
+  "inputs_sha256": {
+    "2017": "5a224991ed4f1cc844827d2be5021ffa54b0b2f90576e5c28ca0c39f3ce581d2",
+    "2018": "c8c98080775af4f76d815b1d8b6be041e96dfeb2c8f14d00de1d2ab23c96305d",
+    "cicdos": "b1a960be2fbd9e22346cff7d8338854737fd4a7536445e98fdd33c0bd8aa6178"
+  },
+  "train_config": {
+    "aug_prob": 0.5,
+    "batch_size": 256,
+    "dropout": 0.3,
+    "emb_dim": 32,
+    "epochs": 30,
+    "focal_alpha": 0.25,
+    "focal_gamma": 2.0,
+    "lr": 0.001,
+    "min_epochs": 5,
+    "n_heads": 4,
+    "patience": null,
+    "select_metric": "auc_pr",
+    "weight_decay": 1e-05
+  },
+  "block_assignment": "per tool label: 20 contiguous file-order blocks; block order randomly permuted with numpy default_rng(split_seed); first 60% train, next 20% val, rest test; target benign: blocks re-permuted, first half calibration, rest test; CV fold = position in permuted order // 4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "sklearn": "1.6.1",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,52 @@
+variant,raw_label,tool,n_raw,n_after_filter,n_final
+2017|benign|keep_first|block_then_dedup,Attempted-relabel-as-Benign,benign,5732,5732,5718
+2017|benign|keep_first|block_then_dedup,Benign,benign,300373,300373,300263
+2017|benign|keep_first|block_then_dedup,DoS GoldenEye,_other,7567,0,0
+2017|benign|keep_first|block_then_dedup,DoS Hulk,_other,158449,0,0
+2017|benign|keep_first|block_then_dedup,DoS Slowhttptest,slowhttptest,1741,1741,1730
+2017|benign|keep_first|block_then_dedup,DoS Slowloris,slowloris,3998,3998,3592
+2017|benign|keep_first|block_then_dedup,Heartbleed,_other,11,0,0
+2018|benign|keep_first|block_then_dedup,Attempted-relabel-as-Benign,benign,6580,6580,6580
+2018|benign|keep_first|block_then_dedup,Benign,benign,3935118,3935118,3925685
+2018|benign|keep_first|block_then_dedup,DoS GoldenEye,_other,22559,0,0
+2018|benign|keep_first|block_then_dedup,DoS Slowloris,slowloris,8490,8490,7438
+cicdos|benign|keep_first|block_then_dedup,Benign,benign,208800,208800,185017
+cicdos|benign|keep_first|block_then_dedup,ddossim,ddossim,5115,5115,5115
+cicdos|benign|keep_first|block_then_dedup,goldeneye,goldeneye,633,633,626
+cicdos|benign|keep_first|block_then_dedup,hulk,hulk,747,747,743
+cicdos|benign|keep_first|block_then_dedup,rudy,rudy,703,703,661
+cicdos|benign|keep_first|block_then_dedup,slowbody2,slowbody2,621,621,616
+cicdos|benign|keep_first|block_then_dedup,slowheaders,slowheaders,1651,1651,1598
+cicdos|benign|keep_first|block_then_dedup,slowloris,slowloris,1858,1858,1850
+cicdos|benign|keep_first|block_then_dedup,slowread,slowread,2786,2786,2785
+cicdos|benign|drop_all|block_then_dedup,Benign,benign,208800,208800,184931
+cicdos|benign|drop_all|block_then_dedup,ddossim,ddossim,5115,5115,5115
+cicdos|benign|drop_all|block_then_dedup,goldeneye,goldeneye,633,633,603
+cicdos|benign|drop_all|block_then_dedup,hulk,hulk,747,747,742
+cicdos|benign|drop_all|block_then_dedup,rudy,rudy,703,703,653
+cicdos|benign|drop_all|block_then_dedup,slowbody2,slowbody2,621,621,586
+cicdos|benign|drop_all|block_then_dedup,slowheaders,slowheaders,1651,1651,1593
+cicdos|benign|drop_all|block_then_dedup,slowloris,slowloris,1858,1858,1850
+cicdos|benign|drop_all|block_then_dedup,slowread,slowread,2786,2786,2783
+2017|drop|keep_first|block_then_dedup,Attempted-relabel-as-Benign,_attempted,5732,0,0
+2017|drop|keep_first|block_then_dedup,Benign,benign,300373,300373,300263
+2017|drop|keep_first|block_then_dedup,DoS GoldenEye,_other,7567,0,0
+2017|drop|keep_first|block_then_dedup,DoS Hulk,_other,158449,0,0
+2017|drop|keep_first|block_then_dedup,DoS Slowhttptest,slowhttptest,1741,1741,1730
+2017|drop|keep_first|block_then_dedup,DoS Slowloris,slowloris,3998,3998,3592
+2017|drop|keep_first|block_then_dedup,Heartbleed,_other,11,0,0
+2018|drop|keep_first|block_then_dedup,Attempted-relabel-as-Benign,_attempted,6580,0,0
+2018|drop|keep_first|block_then_dedup,Benign,benign,3935118,3935118,3925685
+2018|drop|keep_first|block_then_dedup,DoS GoldenEye,_other,22559,0,0
+2018|drop|keep_first|block_then_dedup,DoS Slowloris,slowloris,8490,8490,7438
+2017|benign|keep_first|dedup_then_block,Attempted-relabel-as-Benign,benign,5732,5732,5718
+2017|benign|keep_first|dedup_then_block,Benign,benign,300373,300373,300263
+2017|benign|keep_first|dedup_then_block,DoS GoldenEye,_other,7567,0,0
+2017|benign|keep_first|dedup_then_block,DoS Hulk,_other,158449,0,0
+2017|benign|keep_first|dedup_then_block,DoS Slowhttptest,slowhttptest,1741,1741,1730
+2017|benign|keep_first|dedup_then_block,DoS Slowloris,slowloris,3998,3998,3592
+2017|benign|keep_first|dedup_then_block,Heartbleed,_other,11,0,0
+2018|benign|keep_first|dedup_then_block,Attempted-relabel-as-Benign,benign,6580,6580,6580
+2018|benign|keep_first|dedup_then_block,Benign,benign,3935118,3935118,3925685
+2018|benign|keep_first|dedup_then_block,DoS GoldenEye,_other,22559,0,0
+2018|benign|keep_first|dedup_then_block,DoS Slowloris,slowloris,8490,8490,7438
