@@ -1,0 +1,21 @@
+comparison,fpr_budget,subset,recall,sd
+corrected 2017 → original 2017 (same packets),0.001,all trained-tool flows,0.3864390795926066,0.03639777864636577
+original 2017 → corrected 2017,0.001,all trained-tool flows,0.8345358887636227,0.015918629671811707
+original 2017 → CSE-CIC-IDS2018,0.001,all trained-tool flows,0.8840010755579456,0.12926431731472807
+corrected 2017 → CIC-DoS2017,0.001,all trained-tool flows,0.1509189189189189,0.0848841431021284
+original 2017 → CIC-DoS2017,0.001,all trained-tool flows,0.0,0.0
+corrected 2017 → original 2017 (same packets),0.001,forward payload ≥ 20 B,0.7640163343742493,0.037560105534931505
+original 2017 → corrected 2017,0.001,forward payload ≥ 20 B,0.9043619615280412,0.00840099254061966
+original 2017 → CSE-CIC-IDS2018,0.001,forward payload ≥ 20 B,0.9651654045436429,0.014317451572001415
+corrected 2017 → CIC-DoS2017,0.001,forward payload ≥ 20 B,0.32128883774453393,0.18070847495850123
+original 2017 → CIC-DoS2017,0.001,forward payload ≥ 20 B,0.0,0.0
+corrected 2017 → original 2017 (same packets),0.05,all trained-tool flows,0.4812146359864203,0.014988617181096911
+original 2017 → corrected 2017,0.05,all trained-tool flows,0.8890266816986095,0.0239420854348878
+original 2017 → CSE-CIC-IDS2018,0.05,all trained-tool flows,0.9765528367840817,0.010772204145587454
+corrected 2017 → CIC-DoS2017,0.05,all trained-tool flows,0.7890810810810811,0.12293964502340426
+original 2017 → CIC-DoS2017,0.05,all trained-tool flows,0.0009729729729729599,0.001345935091674443
+corrected 2017 → original 2017 (same packets),0.05,forward payload ≥ 20 B,0.9482104251741532,0.03827909945022417
+original 2017 → corrected 2017,0.05,forward payload ≥ 20 B,0.9239772419398535,0.006801890064425013
+original 2017 → CSE-CIC-IDS2018,0.05,forward payload ≥ 20 B,0.9960143483459545,0.0020371710143743103
+corrected 2017 → CIC-DoS2017,0.05,forward payload ≥ 20 B,0.8662830840046031,0.04632671861420981
+original 2017 → CIC-DoS2017,0.05,forward payload ≥ 20 B,0.00207134637514382,0.002865339378133167

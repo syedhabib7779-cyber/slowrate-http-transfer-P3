@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this repository."
+title: "Low False-Positive Transfer of Flow-Feature Slow-Rate HTTP Detectors across CIC Benchmarks: code and results"
+type: software
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - family-names: Shah
+    given-names: Syed Habib Ullah
+    orcid: "https://orcid.org/0009-0009-4749-8970"
+    email: su92-phcsw-f24-013@superior.edu.pk
+    affiliation: "The Superior University; IDVCR; The University of Lahore"
+  - family-names: Akram
+    given-names: Sheeraz
+    affiliation: "The Superior University; IDVCR"
+  - family-names: Jaffar
+    given-names: M. Arfan
+    affiliation: "The Superior University; IDVCR"
+keywords:
+  - intrusion detection
+  - slow-rate DoS
+  - Slowloris
+  - cross-dataset evaluation
+  - CICIDS2017
+  - CSE-CIC-IDS2018
+  - CIC-DoS2017

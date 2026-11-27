@@ -1,0 +1,103 @@
+panel,kind,size,recall
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0291891891891891
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.2172972972972973
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.2459459459459459
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.001081081081081
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.3762162162162162
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0059459459459459
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0086486486486486
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.3027027027027027
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.021081081081081
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.2432432432432432
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0259459459459459
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.0
+CIC-DoS2017 Slowloris recall at 1%,random,3,0.1691891891891891
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.5821621621621622
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.4227027027027027
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.2324324324324324
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.0
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.3075675675675676
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.412972972972973
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.2448648648648648
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.2324324324324324
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.0
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.0918918918918919
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.2691891891891892
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.0091891891891891
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.027027027027027
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.081081081081081
+CIC-DoS2017 Slowloris recall at 1%,random,6,0.2616216216216216
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.4572972972972973
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.0
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.2297297297297297
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.3448648648648648
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.007027027027027
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.0005405405405405
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.5291891891891892
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.2664864864864865
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.0005405405405405
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.0291891891891891
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.5005405405405405
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.021081081081081
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.0248648648648648
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.2291891891891891
+CIC-DoS2017 Slowloris recall at 1%,random,10,0.4351351351351351
+CIC-DoS2017 Slowloris recall at 1%,scale only,3,0.0
+CIC-DoS2017 Slowloris recall at 1%,volume only,6,0.2918918918918919
+CIC-DoS2017 Slowloris recall at 1%,timing only,10,0.2963963963963964
+CIC-DoS2017 Slowloris recall at 1%,without timing,9,0.0025225225225225
+CIC-DoS2017 Slowloris recall at 1%,without volume,13,0.2810810810810811
+CIC-DoS2017 Slowloris recall at 1%,without scale,16,0.2061261261261261
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0452729693741677
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0934753661784287
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.1098535286284953
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0242343541944074
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.2093209054593874
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0133155792276964
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0808255659121171
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0030625832223701
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.1355525965379494
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.096005326231691
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0723035952063914
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0083888149134487
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0161118508655126
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.0198402130492676
+CIC-DoS2017 all slow-rate recall at 1%,random,3,0.3781624500665779
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.225965379494008
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.5041278295605859
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.0720372836218375
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.0038615179760319
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.1452729693741677
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.1270306258322237
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.1031957390146471
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.3873501997336884
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.0010652463382157
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.1359520639147803
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.0958721704394141
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.0023968042609853
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.0235685752330226
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.140612516644474
+CIC-DoS2017 all slow-rate recall at 1%,random,6,0.1229027962716378
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.1439414114513981
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0018641810918774
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0661784287616511
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.1794940079893475
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0416777629826897
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0195739014647137
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.1798934753661784
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0786950732356857
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0206391478029294
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0191744340878828
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.1548601864181092
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0131824234354194
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0186418109187749
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.0607190412782956
+CIC-DoS2017 all slow-rate recall at 1%,random,10,0.1615179760319574
+CIC-DoS2017 all slow-rate recall at 1%,scale only,3,0.0022636484687083
+CIC-DoS2017 all slow-rate recall at 1%,volume only,6,0.102219263204616
+CIC-DoS2017 all slow-rate recall at 1%,timing only,10,0.1507767421216156
+CIC-DoS2017 all slow-rate recall at 1%,without timing,9,0.0027962716378162
+CIC-DoS2017 all slow-rate recall at 1%,without volume,13,0.1335996449178872
+CIC-DoS2017 all slow-rate recall at 1%,without scale,16,0.0855747891699955
